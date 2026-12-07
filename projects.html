@@ -113,7 +113,7 @@
     </article>
   </section>
 </main>
-<dialog class="image-lightbox" aria-label="Project image preview"><div class="lightbox-toolbar"><span class="lightbox-hint">Zoom to inspect details</span><div><button class="lightbox-zoom-out" type="button" aria-label="Zoom out">−</button><span class="lightbox-zoom-level">Fit</span><button class="lightbox-zoom-in" type="button" aria-label="Zoom in">+</button><button class="lightbox-close" type="button" aria-label="Close image preview">×</button></div></div><img src="" alt=""></dialog>
+<dialog class="image-lightbox" aria-label="Project image preview"><div class="lightbox-toolbar"><span class="lightbox-hint">Pinch or use + / − to zoom · drag to pan</span><div><button class="lightbox-zoom-out" type="button" aria-label="Zoom out">−</button><span class="lightbox-zoom-level">Fit</span><button class="lightbox-zoom-in" type="button" aria-label="Zoom in">+</button><button class="lightbox-close" type="button" aria-label="Close image preview">×</button></div></div><img src="" alt=""></dialog>
 <footer class="site-footer wrap"><span>© 2026 Snehal Maruche</span><details class="footer-contact"><summary>LET'S CONNECT ↗</summary><div class="footer-contact-panel"><a href="mailto:maruche.snehal@gmail.com"><span class="footer-contact-icon">✉</span><span><small>EMAIL</small><strong>maruche.snehal@gmail.com</strong></span></a><a href="tel:+916361290861"><span class="footer-contact-icon">☎</span><span><small>MOBILE</small><strong>+91 6361290861</strong></span></a><a href="https://www.linkedin.com/in/snehal-maruche-622435221" target="_blank" rel="noreferrer"><span class="footer-contact-icon footer-linkedin-icon">in</span><span><small>LINKEDIN</small><strong>View LinkedIn profile ↗</strong></span></a></div></details></footer>
 <script>
   document.querySelectorAll('.project-gallery .project-card').forEach((card) => {
@@ -128,9 +128,24 @@
   const lightboxImage = lightbox.querySelector('img');
   const zoomLevel = lightbox.querySelector('.lightbox-zoom-level');
   let imageZoom = 1;
+  let fitZoom = 1;
+  let minZoom = 1;
+  const activePointers = new Map();
+  let pinchDistance = 0;
+  let panStart = null;
+  const pointerDistance = () => {
+    const points = [...activePointers.values()];
+    return Math.hypot(points[0].x - points[1].x, points[0].y - points[1].y);
+  };
   const fitImage = () => {
     if (!lightboxImage.naturalWidth) return;
-    imageZoom = Math.min(1, (window.innerWidth - 72) / lightboxImage.naturalWidth, (window.innerHeight - 110) / lightboxImage.naturalHeight);
+    const toolbarHeight = lightbox.querySelector('.lightbox-toolbar').getBoundingClientRect().height;
+    const maxWidth = Math.max(1, lightbox.clientWidth - 24);
+    const maxHeight = Math.max(1, lightbox.clientHeight - toolbarHeight - 28);
+    fitZoom = Math.min(1, maxWidth / lightboxImage.naturalWidth, maxHeight / lightboxImage.naturalHeight);
+    minZoom = fitZoom;
+    imageZoom = fitZoom;
+    lightbox.scrollTo(0, 0);
     applyImageZoom('Fit');
   };
   const applyImageZoom = (label) => {
@@ -150,7 +165,59 @@
   });
   lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
   lightbox.querySelector('.lightbox-zoom-in').addEventListener('click', () => { imageZoom = Math.min(imageZoom * 1.25, 3); applyImageZoom(); });
-  lightbox.querySelector('.lightbox-zoom-out').addEventListener('click', () => { imageZoom = Math.max(imageZoom / 1.25, .35); applyImageZoom(); });
+  lightbox.querySelector('.lightbox-zoom-out').addEventListener('click', () => { imageZoom = Math.max(imageZoom / 1.25, minZoom); applyImageZoom(imageZoom === fitZoom ? 'Fit' : undefined); });
+  lightboxImage.addEventListener('pointerdown', (event) => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    lightboxImage.setPointerCapture(event.pointerId);
+    activePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (activePointers.size === 2) {
+      pinchDistance = pointerDistance();
+      panStart = null;
+    } else if (imageZoom > fitZoom) {
+      panStart = { x: event.clientX, y: event.clientY, scrollLeft: lightbox.scrollLeft, scrollTop: lightbox.scrollTop };
+    }
+  });
+  lightboxImage.addEventListener('pointermove', (event) => {
+    if (!activePointers.has(event.pointerId)) return;
+    activePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (activePointers.size >= 2) {
+      const distance = pointerDistance();
+      if (pinchDistance > 0 && distance > 0) {
+        const oldZoom = imageZoom;
+        const newZoom = Math.max(minZoom, Math.min(3, oldZoom * distance / pinchDistance));
+        if (newZoom !== oldZoom) {
+          const points = [...activePointers.values()];
+          const centerX = (points[0].x + points[1].x) / 2;
+          const centerY = (points[0].y + points[1].y) / 2;
+          const imageRect = lightboxImage.getBoundingClientRect();
+          const imageX = (centerX - imageRect.left) / oldZoom;
+          const imageY = (centerY - imageRect.top) / oldZoom;
+          imageZoom = newZoom;
+          applyImageZoom();
+          const resizedRect = lightboxImage.getBoundingClientRect();
+          lightbox.scrollLeft = Math.max(0, resizedRect.left + imageX * newZoom - centerX);
+          lightbox.scrollTop = Math.max(0, resizedRect.top + imageY * newZoom - centerY);
+        }
+      }
+      pinchDistance = distance;
+      panStart = null;
+    } else if (panStart && imageZoom > fitZoom) {
+      lightbox.scrollLeft = panStart.scrollLeft - (event.clientX - panStart.x);
+      lightbox.scrollTop = panStart.scrollTop - (event.clientY - panStart.y);
+    }
+  });
+  const endPointer = (event) => {
+    activePointers.delete(event.pointerId);
+    pinchDistance = 0;
+    panStart = null;
+    if (activePointers.size === 1 && imageZoom > fitZoom) {
+      const [point] = activePointers.values();
+      panStart = { x: point.x, y: point.y, scrollLeft: lightbox.scrollLeft, scrollTop: lightbox.scrollTop };
+    }
+  };
+  lightboxImage.addEventListener('pointerup', endPointer);
+  lightboxImage.addEventListener('pointercancel', endPointer);
+  lightboxImage.addEventListener('lostpointercapture', endPointer);
   window.addEventListener('resize', () => { if (lightbox.open) fitImage(); });
   lightbox.addEventListener('click', (event) => { if (event.target === lightbox) lightbox.close(); });
 </script>
