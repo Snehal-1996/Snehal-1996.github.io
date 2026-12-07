@@ -46,3 +46,6 @@
 .project-gallery .project-kicker{max-width:100%;flex-wrap:wrap}.project-gallery .project-kicker strong{overflow-wrap:anywhere}
 @media(max-width:520px){.project-gallery .coverage-visual{min-height:0;padding:14px}.coverage-heading{gap:10px}.coverage-heading h3{font-size:16px}.coverage-grid{gap:7px}.coverage-tile{padding:9px;min-height:125px}.coverage-index{font-size:8px}.coverage-tile h4{font-size:11px}.coverage-tile p{font-size:10px}}
 @media(max-width:360px){.coverage-grid{grid-template-columns:1fr}.coverage-tile{min-height:0}}
+
+/* Keep project cards and coverage panels within narrow phone viewports. */
+@media(max-width:520px){.project-gallery .project-card,.project-gallery .project-main,.project-gallery .project-main>*{min-width:0}.project-gallery .project-main{grid-template-columns:minmax(0,1fr)}.project-gallery .coverage-visual{width:100%;min-width:0}.project-gallery .coverage-heading>div{min-width:0;flex:1}.project-gallery .coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-gallery .coverage-tile{min-width:0}.project-gallery .project-copy h2{width:auto;overflow-wrap:anywhere}.project-gallery .skill-pills{min-width:0}}
