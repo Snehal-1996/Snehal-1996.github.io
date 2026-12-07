@@ -1,5 +1,229 @@
 <!doctype html>
 <html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#050606"><title>Projects | Snehal Maruche</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css?v=mobile-zoom-20261207"></head>
+<body>
+<header class="site-header wrap"><a class="signature" href="index.html"><span>Hello <b>👋</b></span><span>I'm <em>Snehal</em></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html"><span>⌂</span> Home</a><a href="about.html"><span>♙</span> About</a><a href="resume.html"><span>▤</span> Resume</a><a class="active" href="projects.html"><span>▱</span> Projects</a></nav></header>
+<main class="wrap page-main">
+  <section class="page-panel project-gallery">
+    <div class="page-title"><div><span class="eyebrow">SELECTED WORK · QA PROJECTS</span><h1>Projects & <span class="accent-text">QA stories.</span></h1></div><span class="title-rule"></span></div>
+    <article class="project-card">
+      <div class="project-topline"><span class="eyebrow project-kicker"><strong>ASSET INTELLIGENCE</strong></span></div>
+      <div class="project-main">
+        <div class="project-visual coverage-visual asset-coverage" aria-label="Asset Intelligence quality assurance coverage areas">
+          <div class="coverage-heading"><span class="coverage-icon">AI</span><div><span class="visual-caption">QUALITY COVERAGE</span><h3>Asset Intelligence</h3><p>Risk-focused validation across asset lifecycle, location controls, and user workflows</p></div></div>
+          <div class="coverage-grid">
+            <section class="coverage-tile"><span class="coverage-index">ASSET LIFECYCLE</span><h4>Records & inventory</h4><p>Categories, certification, warranty, custody, and inventory states</p></section>
+            <section class="coverage-tile"><span class="coverage-index">LOCATION & ALERT RULES</span><h4>Tracking & response</h4><p>RFID and activity tracking, restricted locations, missing or misplaced assets, and notifications</p></section>
+            <section class="coverage-tile"><span class="coverage-index">CALCULATIONS & REPORTING</span><h4>Value & visibility</h4><p>Depreciation, live dashboards, asset status, and inventory reports</p></section>
+            <section class="coverage-tile"><span class="coverage-index">USER EXPERIENCE</span><h4>Tasks & mobile</h4><p>Assigned tasks, permissions, and Android/iOS workflows</p></section>
+          </div>
+        </div>
+        <div class="project-copy"><h2>Asset Intelligence Platform</h2><p>Live dashboards bring together asset activity, custodians, value, status, assigned tasks, and inventory. I led QA across interconnected modules, with particular attention to location rules, asset status, alerts, depreciation, reporting, and web and mobile workflows.</p><a class="product-link" href="https://www.omnitaas.com/asset-intelligence/ai" target="_blank" rel="noreferrer">View product overview ↗</a><div class="skill-pills"><span>Selenium WebDriver</span><span>Java</span><span>Azure DevOps</span><span>CI/CD</span></div></div>
+      </div>
+      <div class="qa-story">
+        <div><span class="story-label">RISK</span><p>A critical asset could be incorrectly marked available or remain undiscovered if a location change left status, alerts, tasks, and dashboard information out of sync.</p></div>
+        <div><span class="story-label">QA RESPONSE</span><p>Used rules-based, positive and negative scenarios across RFID and user-activity tracking. Followed status changes through notifications, assigned tasks, dashboards, reports, and resolution; added regression coverage after rule changes.</p></div>
+        <div class="story-result"><span class="story-label">IMPACT</span><p>Connected movement detection, alerts, task assignment, dashboards, and resolution in end-to-end coverage to support release validation.</p></div>
+      </div>
+      <figure class="qa-report-preview"><a class="qa-preview-full" href="asset-intelligence-mobile-final-preview.png" target="_blank" rel="noreferrer" data-lightbox aria-label="Open the full-resolution Asset Intelligence QA report and mobile preview"><img src="asset-intelligence-mobile-final-preview.png" alt="Asset Intelligence QA execution report with Android and iOS mobile app mockups, including a sample user profile and assigned tasks"></a><figcaption>Illustrative QA report and Android/iOS mobile screens · sample data shown. <a href="asset-intelligence-mobile-final-preview.png" target="_blank" rel="noreferrer">Open full-resolution image ↗</a></figcaption></figure>
+    </article>
+    <article class="project-card">
+      <div class="project-topline"><span class="eyebrow project-kicker"><strong>MANUFACTURING INTELLIGENCE</strong></span></div>
+      <div class="project-main">
+        <div class="project-visual coverage-visual manufacturing-coverage" aria-label="TaaS-MI quality assurance coverage areas">
+          <div class="coverage-heading"><span class="coverage-icon">MI</span><div><span class="visual-caption">QUALITY COVERAGE</span><h3>TaaS-MI</h3><p>End-to-end validation across work orders, shop-floor activity, and data exchange</p></div></div>
+          <div class="coverage-grid">
+            <section class="coverage-tile"><span class="coverage-index">WORK ORDER LIFECYCLE</span><h4>State transitions</h4><p>Started, at risk, late, suspended, resumed, and completed states</p></section>
+            <section class="coverage-tile"><span class="coverage-index">LABOR & PAYMENT</span><h4>Hours & calculations</h4><p>Manpower hours, payment calculations, and report reconciliation</p></section>
+            <section class="coverage-tile"><span class="coverage-index">SHOP-FLOOR & MOBILE</span><h4>Tasks & operator flows</h4><p>User-assigned tasks and Android/iOS operator workflows</p></section>
+            <section class="coverage-tile"><span class="coverage-index">API & DATA EXCHANGE</span><h4>Integrations & file flows</h4><p>Postman API validation, CSV imports/exports, scheduled FTP transfers, and SMTP delivery</p></section>
+          </div>
+        </div>
+        <div class="project-copy"><h2>TaaS-MI Manufacturing Intelligence</h2><p>Owned end-to-end QA for a platform connecting shop-floor execution with real-time operational visibility. Scope covered work orders, labor and payment calculations, reporting, user-assigned tasks, mobile apps, and scheduled data exchange.</p><a class="product-link" href="https://www.omnitaas.com/manufacturing-intelligence/mi" target="_blank" rel="noreferrer">View product overview ↗</a><div class="skill-pills"><span>Selenium WebDriver</span><span>Java</span><span>Azure DevOps</span><span>CI/CD</span><span>API Testing</span><span>Postman</span></div></div>
+      </div>
+      <div class="qa-story">
+        <div><span class="story-label">RISK</span><p>Work-order transitions—especially suspension and resumption—could produce inconsistent work-completion, workforce-hour, payment, or status-report values.</p></div>
+        <div><span class="story-label">QA RESPONSE</span><p>Applied state-transition testing and boundary checks for time and payment calculations. Validated assigned tasks, shop-floor activity, dashboards, reports, mobile workflows, large CSV imports and exports, scheduled FTP transfers, and SMTP delivery.</p></div>
+        <div class="story-result"><span class="story-label">IMPACT</span><p>Validated work-order states, labor and payment calculations, mobile tasks, reports, and scheduled data exchange together to help assess release risk across connected workflows.</p></div>
+      </div>
+      <figure class="qa-report-preview"><a class="qa-preview-full" href="taas-mi-mobile-final-preview.png" target="_blank" rel="noreferrer" data-lightbox aria-label="Open the full-resolution TaaS-MI QA report and mobile preview"><img src="taas-mi-mobile-final-preview.png" alt="TaaS-MI QA execution report with Postman API validation coverage and Android and iOS shop-floor mobile app mockups"></a><figcaption>Illustrative QA report, Postman API validation coverage, and Android/iOS mobile screens · sample data shown. <a href="taas-mi-mobile-final-preview.png" target="_blank" rel="noreferrer">Open full-resolution image ↗</a></figcaption></figure>
+    </article>
+    <article class="project-card">
+      <div class="project-topline"><span class="eyebrow project-kicker"><strong>PHOTO LIBRARY &amp; PERSON-BASED CLUSTERING</strong></span></div>
+      <div class="project-main">
+        <div class="project-visual coverage-visual photo-coverage" aria-label="Photo library project quality assurance coverage areas">
+          <div class="coverage-heading"><span class="coverage-icon">SDK</span><div><span class="visual-caption">QUALITY COVERAGE</span><h3>Photo Library</h3><p>QA leadership across person-based grouping and connected device experiences</p></div></div>
+          <div class="coverage-grid">
+            <section class="coverage-tile"><span class="coverage-index">PERSON-BASED GROUPING</span><h4>Profile clusters</h4><p>Validated SDK-powered grouping of photos into matching person profiles</p></section>
+            <section class="coverage-tile"><span class="coverage-index">LARGE PHOTO LIBRARY</span><h4>Dataset scale</h4><p>Tested with 6,000–8,000 photos of different people</p></section>
+            <section class="coverage-tile"><span class="coverage-index">MOBILE EXPERIENCE</span><h4>Android automation</h4><p>31+ Appium test cases to reduce repeat manual testing effort</p></section>
+            <section class="coverage-tile"><span class="coverage-index">TV SET-TOP BOX</span><h4>Cross-device coverage</h4><p>Validated the photo experience on TV as well as mobile</p></section>
+          </div>
+        </div>
+        <div class="project-copy"><h2>Photo Library &amp; Person-Based Clustering</h2><p>Led QA for an SDK-powered photo experience that grouped photos of the same person into a shared profile. Validated the experience across mobile and TV set-top box platforms using a test library of 6,000–8,000 photos.</p><div class="skill-pills"><span>Appium</span><span>Android</span><span>SDK Testing</span><span>Mobile QA</span><span>TV Set-Top Box</span><span>QA Leadership</span></div></div>
+      </div>
+      <div class="qa-story">
+        <div><span class="story-label">RISK</span><p>Person-based clusters could be inconsistent across a large photo library or between mobile and TV experiences.</p></div>
+        <div><span class="story-label">QA RESPONSE</span><p>Led project QA, validated the experience with 6,000–8,000 photos across mobile and TV, and automated 31+ Android test cases using Appium.</p></div>
+        <div class="story-result"><span class="story-label">IMPACT</span><p>Created repeatable Android regression coverage with 31+ Appium tests, reducing manual retesting while leading QA across mobile and TV experiences.</p></div>
+      </div>
+      <figure class="qa-report-preview photo-cluster-preview">
+        <svg viewBox="0 0 1400 700" role="img" aria-labelledby="cluster-title cluster-desc" xmlns="http://www.w3.org/2000/svg">
+          <title id="cluster-title">Illustration of person-based photo clustering</title>
+          <desc id="cluster-desc">A generic concept diagram shows photo thumbnails passing through an SDK grouping step into person profiles, with mobile and TV experiences.</desc>
+          <defs>
+            <linearGradient id="cluster-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b2b"/><stop offset=".55" stop-color="#101522"/><stop offset="1" stop-color="#211635"/></linearGradient>
+            <linearGradient id="cluster-accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#43d4ff"/><stop offset="1" stop-color="#be7bff"/></linearGradient>
+            <linearGradient id="photo-a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4a777"/><stop offset="1" stop-color="#513e79"/></linearGradient>
+            <linearGradient id="photo-b" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#61c8ca"/><stop offset="1" stop-color="#263e72"/></linearGradient>
+            <linearGradient id="photo-c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d893bd"/><stop offset="1" stop-color="#3d3672"/></linearGradient>
+            <filter id="cluster-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"/></filter>
+          </defs>
+          <rect width="1400" height="700" rx="18" fill="url(#cluster-bg)"/>
+          <circle cx="1100" cy="130" r="160" fill="#773dba" opacity=".12" filter="url(#cluster-glow)"/>
+          <text x="48" y="58" fill="#7ddfff" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="3">QA COVERAGE · GENERIC CONCEPT</text>
+          <text x="48" y="108" fill="#f4f6ff" font-family="Arial,sans-serif" font-size="34" font-weight="700">Person-based photo clustering</text>
+          <text x="48" y="143" fill="#b7c5d8" font-family="Arial,sans-serif" font-size="18">Validate profile grouping across a large photo library and connected devices</text>
+          <rect x="48" y="184" width="1304" height="1" fill="#7890ac" opacity=".35"/>
+          <text x="76" y="228" fill="#9de8ff" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">PHOTO INPUTS</text>
+          <text x="560" y="228" fill="#d2a7ff" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">SDK GROUPING</text>
+          <text x="1010" y="228" fill="#9de8ff" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">PERSON PROFILES</text>
+          <g stroke="#ffffff" stroke-opacity=".55" stroke-width="2">
+            <rect x="80" y="258" width="130" height="150" rx="12" fill="url(#photo-a)"/><circle cx="145" cy="310" r="27" fill="#ffd2bd" stroke="none"/><path d="M103 382c8-39 76-49 85 0" fill="#583c72" stroke="none"/>
+            <rect x="230" y="258" width="130" height="150" rx="12" fill="url(#photo-b)"/><circle cx="295" cy="310" r="27" fill="#d9a488" stroke="none"/><path d="M253 382c8-39 76-49 85 0" fill="#254768" stroke="none"/>
+            <rect x="80" y="428" width="130" height="150" rx="12" fill="url(#photo-c)"/><circle cx="145" cy="480" r="27" fill="#f1c3aa" stroke="none"/><path d="M103 552c8-39 76-49 85 0" fill="#553967" stroke="none"/>
+            <rect x="230" y="428" width="130" height="150" rx="12" fill="url(#photo-a)"/><circle cx="295" cy="480" r="27" fill="#d6a288" stroke="none"/><path d="M253 552c8-39 76-49 85 0" fill="#4d375f" stroke="none"/>
+          </g>
+          <rect x="402" y="378" width="115" height="76" rx="18" fill="#18263a" stroke="#55cfff" stroke-width="2"/>
+          <text x="459" y="410" text-anchor="middle" fill="#eaf7ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">SDK</text>
+          <text x="459" y="434" text-anchor="middle" fill="#9bb1c9" font-family="Arial,sans-serif" font-size="13">match &amp; group</text>
+          <path d="M365 337h34M365 505h34M517 416h53" stroke="url(#cluster-accent)" stroke-width="4" fill="none"/><path d="m560 405 15 11-15 11" fill="none" stroke="#b98aff" stroke-width="4"/>
+          <rect x="598" y="274" width="300" height="304" rx="22" fill="#151d2b" stroke="#9c6bde" stroke-width="2"/>
+          <circle cx="748" cy="362" r="43" fill="#35264c" stroke="#d5a5ff" stroke-width="2"/><circle cx="748" cy="348" r="15" fill="#e6b9a2"/><path d="M718 392c4-23 56-23 60 0" fill="#9d67bd"/>
+          <text x="748" y="438" text-anchor="middle" fill="#f3f4ff" font-family="Arial,sans-serif" font-size="22" font-weight="700">Person profile</text>
+          <text x="748" y="470" text-anchor="middle" fill="#aebbd0" font-family="Arial,sans-serif" font-size="16">Related photos grouped together</text>
+          <g transform="translate(666 498)"><rect width="52" height="48" rx="8" fill="url(#photo-a)"/><rect x="58" width="52" height="48" rx="8" fill="url(#photo-b)"/><rect x="116" width="52" height="48" rx="8" fill="url(#photo-c)"/></g>
+          <path d="M898 416h58" stroke="url(#cluster-accent)" stroke-width="4"/><path d="m947 405 15 11-15 11" fill="none" stroke="#7de0ff" stroke-width="4"/>
+          <rect x="982" y="284" width="298" height="128" rx="18" fill="#17263a" stroke="#56cfff" stroke-width="2"/><rect x="1004" y="307" width="78" height="82" rx="11" fill="#263d58" stroke="#8bdfff"/><circle cx="1043" cy="337" r="15" fill="#efc4ab"/><path d="M1022 375c3-16 39-16 42 0" fill="#6c5e9a"/><text x="1102" y="337" fill="#eef6ff" font-family="Arial,sans-serif" font-size="19" font-weight="700">Mobile app</text><text x="1102" y="367" fill="#adbed2" font-family="Arial,sans-serif" font-size="15">Android · Appium</text>
+          <rect x="982" y="440" width="298" height="128" rx="18" fill="#211b35" stroke="#a86cec" stroke-width="2"/><rect x="1004" y="463" width="78" height="82" rx="11" fill="#312744" stroke="#d2a0ff"/><rect x="1018" y="478" width="50" height="35" rx="4" fill="#7b61ad"/><path d="M1029 526h28M1043 513v13" stroke="#dcc9ff" stroke-width="4"/><text x="1102" y="493" fill="#f5efff" font-family="Arial,sans-serif" font-size="19" font-weight="700">TV experience</text><text x="1102" y="523" fill="#c6b6dc" font-family="Arial,sans-serif" font-size="15">Set-top box</text>
+          <rect x="48" y="623" width="1304" height="42" rx="12" fill="#101b2b" stroke="#466484"/><text x="72" y="650" fill="#c6d5e8" font-family="Arial,sans-serif" font-size="15">Illustrative concept only · no client screenshots or production data</text><text x="1320" y="650" text-anchor="end" fill="#8c9fb7" font-family="Arial,sans-serif" font-size="14">6,000–8,000 test photos · 31+ Android tests</text>
+        </svg>
+        <figcaption>Generic photo-clustering concept illustration · no company interface or production data shown.</figcaption>
+      </figure>
+    </article>
+  </section>
+</main>
+<dialog class="image-lightbox" aria-label="Project image preview"><div class="lightbox-toolbar"><span class="lightbox-hint">Pinch or use + / − to zoom · drag to pan</span><div><button class="lightbox-zoom-out" type="button" aria-label="Zoom out">−</button><span class="lightbox-zoom-level">Fit</span><button class="lightbox-zoom-in" type="button" aria-label="Zoom in">+</button><button class="lightbox-close" type="button" aria-label="Close image preview">×</button></div></div><img src="" alt=""></dialog>
+<footer class="site-footer wrap"><span>© 2026 Snehal Maruche</span><details class="footer-contact"><summary>LET'S CONNECT ↗</summary><div class="footer-contact-panel"><a href="mailto:maruche.snehal@gmail.com"><span class="footer-contact-icon">✉</span><span><small>EMAIL</small><strong>maruche.snehal@gmail.com</strong></span></a><a href="tel:+916361290861"><span class="footer-contact-icon">☎</span><span><small>MOBILE</small><strong>+91 6361290861</strong></span></a><a href="https://www.linkedin.com/in/snehal-maruche-622435221" target="_blank" rel="noreferrer"><span class="footer-contact-icon footer-linkedin-icon">in</span><span><small>LINKEDIN</small><strong>View LinkedIn profile ↗</strong></span></a></div></details></footer>
+<script>
+  document.querySelectorAll('.project-gallery .project-card').forEach((card) => {
+    const label = card.querySelector('.project-kicker');
+    if (!label) return;
+    label.addEventListener('mouseenter', () => card.classList.add('is-highlighted'));
+    label.addEventListener('mouseleave', () => card.classList.remove('is-highlighted'));
+    label.addEventListener('focus', () => card.classList.add('is-highlighted'));
+    label.addEventListener('blur', () => card.classList.remove('is-highlighted'));
+  });
+  const lightbox = document.querySelector('.image-lightbox');
+  const lightboxImage = lightbox.querySelector('img');
+  const zoomLevel = lightbox.querySelector('.lightbox-zoom-level');
+  let imageZoom = 1;
+  let fitZoom = 1;
+  let minZoom = 1;
+  const activePointers = new Map();
+  let pinchDistance = 0;
+  let panStart = null;
+  const pointerDistance = () => {
+    const points = [...activePointers.values()];
+    return Math.hypot(points[0].x - points[1].x, points[0].y - points[1].y);
+  };
+  const fitImage = () => {
+    if (!lightboxImage.naturalWidth) return;
+    const toolbarHeight = lightbox.querySelector('.lightbox-toolbar').getBoundingClientRect().height;
+    const maxWidth = Math.max(1, lightbox.clientWidth - 24);
+    const maxHeight = Math.max(1, lightbox.clientHeight - toolbarHeight - 28);
+    fitZoom = Math.min(1, maxWidth / lightboxImage.naturalWidth, maxHeight / lightboxImage.naturalHeight);
+    minZoom = fitZoom;
+    imageZoom = fitZoom;
+    lightbox.scrollTo(0, 0);
+    applyImageZoom('Fit');
+  };
+  const applyImageZoom = (label) => {
+    lightboxImage.style.width = `${Math.round(lightboxImage.naturalWidth * imageZoom)}px`;
+    lightboxImage.style.height = 'auto';
+    zoomLevel.textContent = label || `${Math.round(imageZoom * 100)}%`;
+  };
+  document.querySelectorAll('[data-lightbox]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      if (typeof lightbox.showModal !== 'function') return;
+      event.preventDefault();
+      lightboxImage.src = link.href;
+      lightboxImage.alt = link.querySelector('img').alt;
+      lightboxImage.onload = fitImage;
+      lightbox.showModal();
+    });
+  });
+  lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+  lightbox.querySelector('.lightbox-zoom-in').addEventListener('click', () => { imageZoom = Math.min(imageZoom * 1.25, 3); applyImageZoom(); });
+  lightbox.querySelector('.lightbox-zoom-out').addEventListener('click', () => { imageZoom = Math.max(imageZoom / 1.25, minZoom); applyImageZoom(imageZoom === fitZoom ? 'Fit' : undefined); });
+  lightboxImage.addEventListener('pointerdown', (event) => {
+    if (event.pointerType === 'mouse' && event.button !== 0) return;
+    lightboxImage.setPointerCapture(event.pointerId);
+    activePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (activePointers.size === 2) {
+      pinchDistance = pointerDistance();
+      panStart = null;
+    } else if (imageZoom > fitZoom) {
+      panStart = { x: event.clientX, y: event.clientY, scrollLeft: lightbox.scrollLeft, scrollTop: lightbox.scrollTop };
+    }
+  });
+  lightboxImage.addEventListener('pointermove', (event) => {
+    if (!activePointers.has(event.pointerId)) return;
+    activePointers.set(event.pointerId, { x: event.clientX, y: event.clientY });
+    if (activePointers.size >= 2) {
+      const distance = pointerDistance();
+      if (pinchDistance > 0 && distance > 0) {
+        const oldZoom = imageZoom;
+        const newZoom = Math.max(minZoom, Math.min(3, oldZoom * distance / pinchDistance));
+        if (newZoom !== oldZoom) {
+          const points = [...activePointers.values()];
+          const centerX = (points[0].x + points[1].x) / 2;
+          const centerY = (points[0].y + points[1].y) / 2;
+          const imageRect = lightboxImage.getBoundingClientRect();
+          const imageX = (centerX - imageRect.left) / oldZoom;
+          const imageY = (centerY - imageRect.top) / oldZoom;
+          imageZoom = newZoom;
+          applyImageZoom();
+          const resizedRect = lightboxImage.getBoundingClientRect();
+          lightbox.scrollLeft = Math.max(0, resizedRect.left + imageX * newZoom - centerX);
+          lightbox.scrollTop = Math.max(0, resizedRect.top + imageY * newZoom - centerY);
+        }
+      }
+      pinchDistance = distance;
+      panStart = null;
+    } else if (panStart && imageZoom > fitZoom) {
+      lightbox.scrollLeft = panStart.scrollLeft - (event.clientX - panStart.x);
+      lightbox.scrollTop = panStart.scrollTop - (event.clientY - panStart.y);
+    }
+  });
+  const endPointer = (event) => {
+    activePointers.delete(event.pointerId);
+    pinchDistance = 0;
+    panStart = null;
+    if (activePointers.size === 1 && imageZoom > fitZoom) {
+      const [point] = activePointers.values();
+      panStart = { x: point.x, y: point.y, scrollLeft: lightbox.scrollLeft, scrollTop: lightbox.scrollTop };
+    }
+  };
+  lightboxImage.addEventListener('pointerup', endPointer);
+  lightboxImage.addEventListener('pointercancel', endPointer);
+  lightboxImage.addEventListener('lostpointercapture', endPointer);
+  window.addEventListener('resize', () => { if (lightbox.open) fitImage(); });
+  lightbox.addEventListener('click', (event) => { if (event.target === lightbox) lightbox.close(); });
+</script>
+</body></html>
+<!doctype html>
+<html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#050606"><title>Projects | Snehal Maruche</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head>
 <body>
 <header class="site-header wrap"><a class="signature" href="index.html"><span>Hello <b>👋</b></span><span>I'm <em>Snehal</em></span></a><nav class="main-nav" aria-label="Main navigation"><a href="index.html"><span>⌂</span> Home</a><a href="about.html"><span>♙</span> About</a><a href="resume.html"><span>▤</span> Resume</a><a class="active" href="projects.html"><span>▱</span> Projects</a></nav></header>
