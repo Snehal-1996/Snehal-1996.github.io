@@ -49,3 +49,6 @@
 @media(max-width:360px){.coverage-grid{grid-template-columns:1fr}.coverage-tile{min-height:0}}
 /* Keep project cards and their coverage panels within narrow phone viewports. */
 @media(max-width:520px){.project-gallery .project-card,.project-gallery .project-main,.project-gallery .project-main>*{min-width:0}.project-gallery .project-main{grid-template-columns:minmax(0,1fr)}.project-gallery .coverage-visual{width:100%;min-width:0}.project-gallery .coverage-heading>div{min-width:0;flex:1}.project-gallery .coverage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.project-gallery .coverage-tile{min-width:0}.project-gallery .project-copy h2{width:auto;overflow-wrap:anywhere}.project-gallery .skill-pills{min-width:0}}
+
+/* Enable touch gestures inside the project image viewer. */
+.image-lightbox img{touch-action:none;user-select:none;-webkit-user-drag:none;cursor:grab}.image-lightbox img:active{cursor:grabbing}
